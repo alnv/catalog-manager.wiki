@@ -1,6 +1,8 @@
 
 ## Catalog Manager installieren
 
+Der Catalog Manager unterstützt Contao 3.5 und Contao 4.3. Hier können Sie nachlesen wie Sie den Catalog Manager installieren.
+
 ### Catalog Manager für Contao 3.5
 Gehen Sie in das Contao Backend ( /contao ) und klicken Sie auf **Erweiterungskatalog**. Danach geben Sie einfach **Catalog Manager** in das Suchfeld ein.
 
