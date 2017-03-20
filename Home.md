@@ -1,1 +1,3 @@
-Welcome to the catalog-manager wiki!
+Catalog Manager Dokumentation
+* [Installieren](https://github.com/alnv/catalog-manager/wiki/Installieren)
+* [Grundlagen](https://github.com/alnv/catalog-manager/wiki/Grundlagen)
