@@ -52,3 +52,18 @@ Hier können Sie ein oder mehrere Felder auswählen. Diese werden für die Sorti
 
 **Kopffelder**
 Wenn diese Tabelle eine _Elterntabelle_ besitzt und bei den Ansicht Einstellungen wurde die Ansicht _Darstellung der Kinddatensätze eines Elterndatensatzes_ ausgewählt, können Sie Kopffelder auswählen. Dabei werden die Eltern Kopffelder bei den Kinddatensätzen angezeigt wie es bei dem Nachrichten oder dem Events Modul der Fall ist.
+
+**Format**
+Hier können Sie den ausgegeben Titel etwas individualisieren: `<span style="color:tomato">%s</span>`
+
+
+### Navigation Einstellungen
+
+**Als Back end Modul verwenden**
+Ihr Backend Modul wird in der Contao Backend Hauptnavigation angezeigt.
+
+**Navigationsbereich**
+Hier können Sie den Navigationsbereich auswählen.
+
+**Position**
+Hier können Sie die Position Ihres Backend Moduls auswählen.
