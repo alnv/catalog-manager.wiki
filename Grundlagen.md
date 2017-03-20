@@ -2,6 +2,7 @@
 
 Catalog Manager finden Sie unter **System > Catalog Manager**. Wenn Sie den Catalog Manager öffnen, klicken Sie rechts oben auf **Neues Katalog anlegen**. Danach sollte sich eine neue Eingabemaske öffnen. Dort können Sie Ihr Backend Modul einstellen.
 
+
 ### Tabellen Einstellungen
 
 **Modulname**
@@ -15,6 +16,7 @@ Hier können Sie Ihr Backend Modul beschreiben auch die Beschreibung sollte mög
 
 **Information**
 Hier können Sie eine Zusatzinformation über Ihr Backend Modul eintragen. Diese Information sollte Ihnen bei der Auffindbarkeit des Moduls helfen.
+
 
 ### Ansicht Einstellungen
 
@@ -38,3 +40,15 @@ Hier können Sie eine Elterntabelle für Ihre Tabelle auswählen. Bitte beachten
 
 **Inhaltselemente verwenden**
 Hier können Sie Ihrem Backend Modul Inhaltselemente ( tl_content ) zuweisen. Genauso wie Sie es vom Nachrichten oder Events Modul her kennen.
+
+
+### Spalten Einstellungen
+
+**Mehrere Spalten anzeigen**
+Hier können Sie Ihre Datensätze in einer Tabellen Ansicht anzeigen. Genauso wie es bei Benutzern oder Mitglieder der Fall ist. Bei den **Felder** können Sie die entsprechenden Felder auswählen.
+
+**Felder**
+Hier können Sie ein oder mehrere Felder auswählen. Diese werden für die Sortierung verwendet aber auch für die Tabellen Ansicht.
+
+**Kopffelder**
+Wenn diese Tabelle eine _Elterntabelle_ besitzt und bei den Ansicht Einstellungen wurde die Ansicht _Darstellung der Kinddatensätze eines Elterndatensatzes_ ausgewählt, können Sie Kopffelder auswählen. Dabei werden die Eltern Kopffelder bei den Kinddatensätzen angezeigt wie es bei dem Nachrichten oder dem Events Modul der Fall ist.
