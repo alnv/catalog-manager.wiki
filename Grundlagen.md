@@ -67,3 +67,23 @@ Hier können Sie den Navigationsbereich auswählen.
 
 **Position**
 Hier können Sie die Position Ihres Backend Moduls auswählen.
+
+
+### Operation Einstellungen
+
+**Operationen**
+Hier können Sie Ihren Datensätze Operatoren zuweisen.
+* Verschieben
+* Duplizieren
+* Aus/Einblenden ( + Datensatz verstecken Palette wird hinzugefügt )
+
+
+### Panel Einstellungen
+
+**Panel**
+Hier können wir die Contao typischen Backend Panel hinzufügen.
+
+* Filter
+* Suche
+* Limit
+* Sortierung
