@@ -60,7 +60,7 @@ Hier können Sie den ausgegeben Titel etwas individualisieren: `<span style="col
 ### Navigation Einstellungen
 
 **Als Back end Modul verwenden**
-Ihr Backend Modul wird in der Contao Backend Hauptnavigation angezeigt.
+Ihr Backend Modul wird in der Contao Backend Hauptnavigation angezeigt. Diese Option funktioniert nicht mit einer Elterntabelle.
 
 **Navigationsbereich**
 Hier können Sie den Navigationsbereich auswählen.
