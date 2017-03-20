@@ -14,3 +14,5 @@ Gehen Sie in das Contao Backend ( /contao ) und klicken Sie auf **Erweiterungska
 * Öffnen Sie die **app/AppKernel.php** und fügen Sie folgenden Code: `new Contao\CoreBundle\HttpKernel\Bundle\ContaoModuleBundle( ('catalog-manager'), $this->getRootDir() )` an das Ende des $bundles Array's ein
 * Leeren Sie Ihren Cache: `./bin/console cache:clear --env=prod` ( Terminal Befehl )
 * Öffnen Sie das **Install-Tool** ( contao/install ) in Ihren Browser und installieren Sie alle nötigen Tabellen und Spalten.
+
+Weiter geht es mit den [Grundlagen >>](https://github.com/alnv/catalog-manager/wiki/Grundlagen)
