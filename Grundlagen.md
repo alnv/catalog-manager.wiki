@@ -53,16 +53,16 @@ Hier können Sie Ihre Datensätze in einer Tabellenansicht anzeigen. Bei dem Ein
 Hier können Sie ein oder mehrere Felder auswählen. _Diese Felder werden für die Sortierung aber auch für die Tabellen Ansicht verwendet._
 
 **Kopffelder**
-Wenn diese Tabelle eine _Elterntabelle_ besitzt und bei den Ansicht Einstellungen wurde die Ansicht _Darstellung der Kinddatensätze eines Elterndatensatzes_ ausgewählt, können Sie Kopffelder auswählen. Dabei werden die Eltern Kopffelder bei den Kinddatensätzen angezeigt wie es bei dem Nachrichten oder dem Events Modul der Fall ist.
+Diese Einstellung setzt eine zugewiesene **Elterntabelle** und **Ansicht** als _Darstellung der Kinddatensätze eines Elterndatensatzes_ voraus. Dabei werden die Eltern Kopffelder bei den Kinddatensätzen angezeigt wie es bei dem Nachrichten oder dem Events Modul der Fall ist.
 
 **Format**
-Hier können Sie den ausgegeben Titel etwas individualisieren: `<span style="color:tomato">%s</span>`
+Hier können Sie den ausgegeben Titel etwas individualisieren z.B: `<span style="color:tomato">%s</span>`
 
 
 ### Navigation Einstellungen
 
 **Als Back end Modul verwenden**
-Ihr Backend Modul wird in der Contao Backend Hauptnavigation angezeigt. Diese Option funktioniert nicht mit einer Elterntabelle.
+Ihr Backend Modul wird in der Contao Backend Hauptnavigation angezeigt. _Diese Option funktioniert nicht mit einer Elterntabelle._
 
 **Navigationsbereich**
 Hier können Sie den Navigationsbereich auswählen.
