@@ -1,21 +1,23 @@
 ## Backend Modul erstellen
 
-Catalog Manager finden Sie unter **System > Catalog Manager**. Wenn Sie den Catalog Manager öffnen, klicken Sie rechts oben auf **Neues Katalog anlegen**. Danach sollte sich eine neue Eingabemaske öffnen. Dort können Sie Ihr Backend Modul einstellen.
+Das Catalog Manager Modul finden Sie in der Hauptnavigation unter **System**.
 
+**Backend Modul anlegen**
+Klicken Sie rechts oben auf **Neues Katalog anlegen**, danach sollte sich eine Eingabemaske öffnen.
 
 ### Tabellen Einstellungen
 
 **Modulname**
-Bitte geben Sie Ihren Modulnamen ein. Dieser sollte möglichst kurz und knackig sein :)
+Bitte geben Sie Ihren Modulnamen ein. Dieser sollte möglichst kurz und knackig sein.
 
 **Tabelle**
-Der eingegebene Name wird unverändert für den Namen der Datenbank Tabelle verwendet. Bitte vermeiden Sie Tabellen Bezeichnungen die mit _tl__ beginnen.
+Der eingegebene Name wird unverändert für den Namen der Datenbank Tabelle verwendet. Bitte vermeiden Sie Tabellennamen die mit _tl__ beginnen.
 
 **Beschreibung**
 Hier können Sie Ihr Backend Modul beschreiben auch die Beschreibung sollte möglichst kurz und knackig sein.
 
 **Information**
-Hier können Sie eine Zusatzinformation über Ihr Backend Modul eintragen. Diese Information sollte Ihnen bei der Auffindbarkeit des Moduls helfen.
+Hier können Sie eine Zusatzinformation über Ihr Backend Modul eintragen. Diese Information hilft Ihnen bei der Auffindbarkeit des Moduls.
 
 
 ### Ansicht Einstellungen
@@ -30,25 +32,25 @@ Es gibt 5 verschiedene Ansicht Typen:
 * Darstellung als Baum. Diese Ansicht ähnelt der Seitenstruktur Ansicht.
 
 **Sortierung**
-Die Felder anhand die Sortierung erfolgt, können Sie unter der Palette **Spalten Einstellungen > Felder** auswählen. Bitte beachten Sie, wenn Sie sich für eine Sortierung nach dem Datum entscheiden, müssen Sie unbedingt ein Feld vom Typ Datum auswählen.
+Hier können Sie Ihre Datensätze sortieren. Die Felder anhand die Sortierung erfolgt, können Sie unter der Palette **Spalten Einstellungen** im Eingabefeld **Felder** auswählen.
 
 **Kindtabellen**
-Hier können Sie Ihrem Backend Modul eine oder mehrere Kindtabellen zuweisen.
+Hier können Sie eine oder mehrere Kindtabellen zuweisen.
 
 **Elterntabelle**
-Hier können Sie eine Elterntabelle für Ihre Tabelle auswählen. Bitte beachten Sie wenn Sie eine Elterntabelle zuweisen, können Sie dieses Modul nicht mehr in der Hauptnavigation anzeigen.
+Hier können Sie eine Elterntabelle für Ihre Tabelle auswählen. _Bitte beachten Sie wenn Sie eine Elterntabelle zuweisen, können Sie dieses Modul nicht mehr in der Hauptnavigation anzeigen_.
 
 **Inhaltselemente verwenden**
-Hier können Sie Ihrem Backend Modul Inhaltselemente ( tl_content ) zuweisen. Genauso wie Sie es vom Nachrichten oder Events Modul her kennen.
+Hier können Sie Ihrem Backend Modul Inhaltselemente ( tl_content ) zuweisen.
 
 
 ### Spalten Einstellungen
 
 **Mehrere Spalten anzeigen**
-Hier können Sie Ihre Datensätze in einer Tabellen Ansicht anzeigen. Genauso wie es bei Benutzern oder Mitglieder der Fall ist. Bei den **Felder** können Sie die entsprechenden Felder auswählen.
+Hier können Sie Ihre Datensätze in einer Tabellenansicht anzeigen. Bei dem Eingabefeld **Felder** können Sie die entsprechenden Felder auswählen.
 
 **Felder**
-Hier können Sie ein oder mehrere Felder auswählen. Diese Felder werden für die Sortierung aber auch für die Tabellen Ansicht verwendet.
+Hier können Sie ein oder mehrere Felder auswählen. _Diese Felder werden für die Sortierung aber auch für die Tabellen Ansicht verwendet._
 
 **Kopffelder**
 Wenn diese Tabelle eine _Elterntabelle_ besitzt und bei den Ansicht Einstellungen wurde die Ansicht _Darstellung der Kinddatensätze eines Elterndatensatzes_ ausgewählt, können Sie Kopffelder auswählen. Dabei werden die Eltern Kopffelder bei den Kinddatensätzen angezeigt wie es bei dem Nachrichten oder dem Events Modul der Fall ist.
