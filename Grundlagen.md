@@ -56,7 +56,8 @@ Hier können Sie ein oder mehrere Felder auswählen. _Diese Felder werden für d
 Diese Einstellung setzt eine zugewiesene **Elterntabelle** und **Ansicht** als _Darstellung der Kinddatensätze eines Elterndatensatzes_ voraus. Dabei werden die Eltern Kopffelder bei den Kinddatensätzen angezeigt wie es bei dem Nachrichten oder dem Events Modul der Fall ist.
 
 **Format**
-Hier können Sie den ausgegeben Titel etwas individualisieren z.B: `<span style="color:tomato">%s</span>`
+Hier können Sie den ausgegeben Titel etwas individualisieren z.B: 
+`<span style="color:tomato">%s</span>`
 
 
 ### Navigation Einstellungen
