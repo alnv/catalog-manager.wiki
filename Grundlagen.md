@@ -50,7 +50,7 @@ Hier können Sie Ihrem Backend Modul Inhaltselemente ( tl_content ) zuweisen.
 Hier können Sie Ihre Datensätze in einer Tabellenansicht anzeigen. Bei dem Eingabefeld **Felder** können Sie die entsprechenden Felder auswählen.
 
 **Felder**
-Hier können Sie ein oder mehrere Felder auswählen. _Diese Felder werden für die Sortierung aber auch für die Tabellen Ansicht verwendet._
+Hier können Sie ein oder mehrere Felder auswählen. _Diese Felder werden für die Sortierung aber auch für die Tabellenansicht verwendet._
 
 **Kopffelder**
 Diese Einstellung setzt eine zugewiesene **Elterntabelle** und **Ansicht** als _Darstellung der Kinddatensätze eines Elterndatensatzes_ voraus. Dabei werden die Eltern Kopffelder bei den Kinddatensätzen angezeigt wie es bei dem Nachrichten oder dem Events Modul der Fall ist.
