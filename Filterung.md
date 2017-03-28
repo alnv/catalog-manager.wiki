@@ -50,3 +50,11 @@ Wenn der Seitenbesucher seine Filterkriterien eingibt, werden die Filterkriterie
 **{{CTLG_ACTIVE::_Feldname_}}**
 
 Diese InsertTags können wir in die Wert **Spalte** von den **Taxonomies** eintragen.
+
+![Catalog Manager Filterung](http://catalog-manager.alexandernaumov.de/files/media/screenshots/how2Filter.png)
+
+1. Bitte wählen Sie Ihre Filterformular Felder aus    
+2. Gehen Sie zu Ihrer Listenansicht und aktivieren Sie **Taxonomies verwenden**    
+3. Erstellen Sie Ihre Taxonomies Felder. In die **Wert** Spalte können Sie den **CTLG_ACTIVE** InsertTag eingeben: {{CTLG_ACTIVE::meinFeldname}}. Wählen Sie den richtigen **Operator** aus.    
+4. Den Feldnamen für den InsertTag finden Sie in der jeweiligen Eingabemaske des Feldes.
+     
