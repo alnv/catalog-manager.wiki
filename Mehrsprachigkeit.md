@@ -23,9 +23,9 @@ Wir erstellen für die Datensatz Tabelle ein Fallback Eingabefeld. Dabei handelt
 ![Catalog Manager Filterung](http://catalog-manager.alexandernaumov.de/files/media/mehrsprachigkeit/step-5.png)
 
 ### Schritt 6
-Als nächstes müssen wir den changelanguage Modul aktivieren. Dazu gehen wir zu den Datensätzen Tabelle Einstellungen und aktivieren Sprachwechsler Modul verwenden aus. Wir übergeben unser Fallback Feld und das Sprachen Feld. Die Sprache beziehen wir aus der Eltern Tabelle.
+Als nächstes müssen wir den changelanguage Modul aktivieren. Dazu gehen wir zu den Datensätzen Tabelle Einstellungen und aktivieren **Sprachwechsler Modul verwenden** aus. Wir übergeben unser Fallback und das Sprachen Feld. Die Sprache beziehen wir aus der Eltern Tabelle.
 ![Catalog Manager Filterung](http://catalog-manager.alexandernaumov.de/files/media/mehrsprachigkeit/step-6.png)
 
 ### Schritt 7
-Als letztes müssen wir auf der Detailseite der Datensätze die Einträge übersetzen. Dazu gehen wir zu der Seitenstruktur und wählen die Detailseite aus und aktivieren bei den Einstellungen Einträge übersetzen. Dort übergeben wir die Datensatz Tabelle.
+Als letztes müssen wir auf der Detailseite der Datensätze die Einträge übersetzen. Dazu gehen wir zu der Seitenstruktur und wählen die Detailseite aus und aktivieren bei den Einstellungen **Einträge übersetzen**. Dort übergeben wir die Datensatz Tabelle.
 ![Catalog Manager Filterung](http://catalog-manager.alexandernaumov.de/files/media/mehrsprachigkeit/step-7.png)
