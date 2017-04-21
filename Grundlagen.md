@@ -40,7 +40,7 @@ Wir sehen nun ein Backend Modul **Produkte**, dort können wir nun Datensätze a
 
 ### Schritt 7 > Listenansicht erstellen
 
-Als nächstes erstellen wir ein **Frontend Modul** von Modultyp **Catalog Listenansicht**. Wir müssen ein Backend Modul auswählen, welches im Frontend angezeigt werden soll.
+Als nächstes erstellen wir ein **Frontend Modul** vom Modultyp **Catalog Listenansicht**. Wir müssen ein Backend Modul auswählen, welches im Frontend angezeigt werden soll.
 
 ![Listenansicht erstellen](http://catalog-manager.alexandernaumov.de/files/media/grundlagen/step-7.png)
 
