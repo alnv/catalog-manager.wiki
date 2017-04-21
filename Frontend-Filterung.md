@@ -11,7 +11,6 @@ Als ersten benötigen wir ein Frontend Modul vom Modultyp **Catalog Filterformul
 
 Jetzt können wir Formular Felder für unser Filterformular auswählen. Nur ausgewählte Formular Felder werden für den Besucher sichtbar.
 
-![Filterformular erstellen](http://catalog-manager.alexandernaumov.de/files/media/frontend-filterung/step-2.png)
 
 ### Step 3 > Formular Einstellungen
 
