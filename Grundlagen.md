@@ -44,7 +44,7 @@ Als nächstes erstellen wir ein **Frontend Modul** von Modultyp **Catalog Listen
 
 ![Listenansicht erstellen](http://catalog-manager.alexandernaumov.de/files/media/grundlagen/step-7.png)
 
-### > Schritt 8 Listenansicht als Inhaltselement einbinden
+### Schritt 8 > Listenansicht als Inhaltselement einbinden
 Im Grunde war es auch schon alles. Dieses Frontend Modul müssen wir nur noch als Inhaltselement auf einer Seite einblenden. Die Listenansicht erzeugt automatisch eine Detailseite.
 
 ![Listenansicht als Inhaltselement einbinden](http://catalog-manager.alexandernaumov.de/files/media/grundlagen/step-8.png)
