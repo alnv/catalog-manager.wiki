@@ -19,7 +19,7 @@ Wir verwenden die Sprachen Tabelle als Backend Modul und erstellen ein Datensatz
 ![Catalog Manager Filterung](http://catalog-manager.alexandernaumov.de/files/media/mehrsprachigkeit/step-4.png)
 
 ### Schritt 5
-Wir erstellen für die Datensatz Tabelle ein Fallback Eingabefeld. Dabei handelt es sich um ein Select-Menü mit einer Datenbank Auswahlliste von allen Datensätzen. Bei Taxonomies/Filter filtern wir die Fallback Datensätze nach der Hauptsprache. Wir wählen den Feld Elternelement [ pid ] und den Operator Gleich aus. Die zugvorgemerkte ID übergeben wir in die Wert Spalte.
+Wir erstellen für die Datensatz Tabelle ein Fallback Eingabefeld. Dabei handelt es sich um ein Select-Menü mit einer Datenbank Auswahlliste von allen Datensätzen. Bei Taxonomies/Filter filtern wir die Fallback Datensätze nach der Hauptsprache. Wir wählen den Feld _Elternelement [pid]_ und den Operator _Gleich_ aus. Die zugvorgemerkte ID übergeben wir in die Wert Spalte.
 ![Catalog Manager Filterung](http://catalog-manager.alexandernaumov.de/files/media/mehrsprachigkeit/step-5.png)
 
 ### Schritt 6
