@@ -5,7 +5,7 @@ Diese Beispiel Konfiguration basiert auf das **Immobilien Modul** aus der [Demo 
 ### Step 1 > Filterformular erstellen
 Als ersten benötigen wir ein Frontend Modul vom Modultyp **Catalog Filterformular**. Dort müssen wir einen unserer Backend Module auswählen. Aus diesem Backend Modul werden alle möglichen Formular Felder automatisch erzeugt.
 
-![Filterformular erstellen](http://catalog-manager.alexandernaumov.de/files/media/frontend-filterung/step-1.png)
+[Filterformular erstellen](http://catalog-manager.alexandernaumov.de/files/media/frontend-filterung/step-1.png)
 
 ### Step 2 > Formular Felder
 
