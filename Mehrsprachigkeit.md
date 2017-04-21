@@ -1,6 +1,6 @@
 ## Mehrsprachige Datensätze
 
-Diese Beispiel Konfiguration basiert auf den **Büroartikel Modul** aus der [Demo Seite](http://catalog-manager-demo.alexandernaumov.de/buroartikel.html) des Catalog Managers. Backend Zugangsdaten gibt es [hier](http://catalog-manager-demo.alexandernaumov.de).
+Diese Beispiel Konfiguration basiert auf das **Büroartikel Modul** aus der [Demo Seite](http://catalog-manager-demo.alexandernaumov.de/buroartikel.html) des Catalog Managers. Backend Zugangsdaten gibt es [hier](http://catalog-manager-demo.alexandernaumov.de).
 
 ### Schritt 1
 Wir erstellen zwei Tabellen. Eines für die Datensätze und das andere für die Sprachen
