@@ -15,7 +15,7 @@ Wir erstellen für die Sprachen Tabelle ein Feld Sprache. Das Eingabefeld kann v
 ![Catalog Manager Filterung](http://catalog-manager.alexandernaumov.de/files/media/mehrsprachigkeit/step-3.png)
 
 ### Schritt 4
-4. Wir verwenden die Sprachen Tabelle als Backend Modul und erstellen ein Datensatz als Hauptsprache und merken uns die ID
+Wir verwenden die Sprachen Tabelle als Backend Modul und erstellen ein Datensatz als Hauptsprache und merken uns die ID
 ![Catalog Manager Filterung](http://catalog-manager.alexandernaumov.de/files/media/mehrsprachigkeit/step-4.png)
 
 ### Schritt 5
