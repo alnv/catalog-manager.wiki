@@ -27,7 +27,7 @@ Je nachdem wie wir uns entschieden haben, ob wir mehrere Felder oder nur ein Fel
 
 ![Catalog Manager Filterung](http://catalog-manager.alexandernaumov.de/files/media/umkreissuche/step-3.png)
 
-### Schritt 4 > Datensätze einfplfegen
+### Schritt 4 > Datensätze einpflegen
 
 Wir erstellen einige Datensätze bzw. Freizeitparks.
 
