@@ -1,4 +1,4 @@
-## Umkreissuche
+## Umkreissuche konfigurieren
 
 Diese Beispiel Konfiguration basiert auf das **Freizeitparks Modul** aus der [Demo Seite](http://catalog-manager-demo.alexandernaumov.de/freizeitparks.html) des Catalog Managers. Backend Zugangsdaten gibt es [hier](http://catalog-manager-demo.alexandernaumov.de).
 
