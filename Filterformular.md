@@ -1,6 +1,6 @@
 ## Catalog Filterformular
 
-Für die Filterung der Datensätze, benötigen wir einen Filter Formular. Dazu erstellen wir ein neues Frontend Modul **Catalog Filterformualr**.
+Für die Filterung der Datensätze, benötigen wir einen Filter Formular. Dazu erstellen wir ein neues Frontend Modul **Catalog Filterformular**.
 
 ### Allgemeine Einstellungen
 
